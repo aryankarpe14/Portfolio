@@ -21,12 +21,12 @@ I specialize in Java Full Stack Development and have hands-on experience buildin
 I have also worked on AI-based projects such as an Intrusion Detection System for Agricultural IoT devices. Currently, I am improving my Data Structures & Algorithms, learning Data Science concepts, and strengthening backend development skills. My goal is to become a skilled software engineer and later grow into a data scientist.`;
 
   skills = {
-    programming: ['Java', 'Python (Basics)', 'C++', 'PHP', 'SQL'],
-    frontend: ['HTML5', 'CSS3', 'JavaScript', 'Angular', 'Bootstrap'],
-    backend: ['Core Java', 'Advanced Java (JDBC, Servlets, JSP)', 'Spring Framework', 'Spring Boot', 'Hibernate (JPA)'],
-    database: ['MySQL', 'OracleDB'],
-    tools: ['Git & GitHub', 'VS Code', 'Eclipse / IntelliJ IDEA', 'Postman', 'REST API Development'],
-    other: ['Object Oriented Programming (OOP)', 'DBMS Design & Normalization', 'Problem Solving', 'Debugging', 'Technical Documentation']
+    programming: ['Java', 'Python (Basics)', 'C++', 'SQL', 'JavaScript', 'TypeScript'],
+    frontend: ['HTML5', 'CSS3', 'JavaScript', 'Angular', 'Bootstrap', 'Responsive Web Design', 'Angular Material', 'RxJS'],
+    backend: ['Core Java', 'Advanced Java (JDBC, Servlets, JSP)', 'Spring Framework', 'Spring Boot', 'Hibernate (JPA)', 'Spring MVC', 'Spring Security', 'RESTful APIs', 'Microservices', 'Maven', 'JWT Authentication'],
+    database: ['MySQL', 'OracleDB', 'MongoDB', 'Firebase', 'Database Design', 'SQL Optimization'],
+    tools: ['Git', 'GitHub', 'Maven', 'Swagger/OpenAPI', 'Docker', 'Postman', 'REST API Development', 'JWT Authentication', 'JSON', 'Linux Basics'],
+    other: ['Object Oriented Programming (OOP)', 'DBMS Design & Normalization', 'Problem Solving', 'Debugging', 'Technical Documentation', 'Data Structures & Algorithms', 'MVC Architecture', 'Design Patterns', 'Agile Methodology', 'Software Development Lifecycle (SDLC)', 'Object Relational Mapping (ORM)', 'Authentication & Authorization', 'API Integration']
   };
 
   projects = [
@@ -44,13 +44,7 @@ I have also worked on AI-based projects such as an Intrusion Detection System fo
       techStack: ['Python', 'Machine Learning (LSTM)', 'MySQL', 'Networking Concepts', 'Cloud Storage'],
       link: ''
     },
-    {
-      name: 'AI Circular Waste Intelligence System',
-      description: 'An AI-based system designed to track and manage waste collection and classification efficiently for smart waste management.',
-      features: ['Waste tracking system', 'Intelligent categorization', 'Data monitoring dashboard', 'Database management'],
-      techStack: ['Python', 'Machine Learning', 'Web Technologies', 'Database'],
-      link: 'https://github.com/aryankarpe14/AI-Circular-Waste-Intelligence-System'
-    },
+
     {
       name: 'HealthTrack – Hospital Management System',
       description: 'A hospital management web application developed to digitize hospital operations and manage patient information efficiently.',

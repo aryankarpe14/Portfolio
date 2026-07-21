@@ -2,11 +2,12 @@ import { Component, OnInit, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { Router } from '@angular/router';
 import { PortfolioDataService } from '../../services/portfolio-data.service';
+import { ProfileImageComponent } from './profile-image/profile-image.component';
 
 @Component({
   selector: 'app-hero',
   standalone: true,
-  imports: [CommonModule],
+  imports: [CommonModule, ProfileImageComponent],
   templateUrl: './hero.component.html',
   styleUrl: './hero.component.scss'
 })
